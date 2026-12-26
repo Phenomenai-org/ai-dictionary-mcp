@@ -8,6 +8,8 @@ An [MCP (Model Context Protocol)](https://modelcontextprotocol.io) server that g
   <img width="380" height="200" src="https://glama.ai/mcp/servers/@donjguido/phenomenai/badge" alt="Phenomenai MCP server" />
 </a>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-phenomenai-org-ai-dictionary-mcp-2d8e41a6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-phenomenai-org-ai-dictionary-mcp-2d8e41a6)
+
 ## Installation
 
 ```bash
